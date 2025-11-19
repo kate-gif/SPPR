@@ -1,0 +1,18 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    var controller = ViewContext.RouteData.Values["controller"]?.ToString()?.ToLower() ?? String.Empty;
+}
+
+<!-- меню сайта -->
+<a class="navbar-brand" href="#">35350044</a>
+<div class="navbar-nav">
+    <a class="nav-item nav-link @(controller == "home" ? "active" : "")" asp-controller="Home" asp-action="Index">Л61</a>
+    <a class="nav-item nav-link @(controller == "home" ? "active" : "")" asp-controller="Product" asp-action="Index">Каталог</a>
+    <a class="nav-item nav-link @(controller == "home" ? "active" : "")" asp-area="Admin" asp-controller="Home" asp-action="Index">Администрирование</a>
+    <!--<a asp-action="Index" asp-controller="Home"></a>-->
+    <a class="nav-item nav-link @(controller == "home" ? "active" : "")" asp-controller="Cart" asp-action="Index">Cart</a>
+    <a class="nav-item nav-link @(controller == "home" ? "active" : "")" asp-controller="Account" asp-action="LogOut">Account</a>
+</div>
+<!-- меню сайта - конец -->

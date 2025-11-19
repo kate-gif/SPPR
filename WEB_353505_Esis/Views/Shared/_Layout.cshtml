@@ -1,0 +1,54 @@
+﻿<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>@ViewBag.Title</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <!-- <link rel="stylesheet" href="~/lib/font-awesome/css/all.min.css" /> -->
+    <!--<link rel="stylesheet" href="~/WebLabs_BSUIR_V02.styles.css" asp-append-version="true" />-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav class="navbar bg-dark navbar-expand-md border-bottom border-body" data-bs-theme="dark">
+
+                <!-- Вставка частичного представления меню сайта -->
+                <partial name="_SiteMenu" />
+
+                <!-- Информация пользователя -->
+                <partial name="_InfoUser" />
+                <!-- Информация пользователя - конец -->
+            </nav> <!-- Панель навигации - конец -->
+        </div><!-- container - конец -->
+    </header><!-- header - конец -->
+    <main class="container">
+        
+            @RenderBody()
+        
+    </main>
+    <footer>
+        <div class="container footer">
+            <a class="nav-item nav-link" href="http://www.facebook.com">
+                <i class="bi-facebook" style="font-size: 2rem"></i>
+            </a>
+            <a class="nav-item nav-link" href="http://www.vk.com">
+                <i class="bi-twitter" style="font-size: 2rem"></i>
+            </a>
+            <a class="nav-item nav-link" href="http://www.twitter.com">
+                <i class="bi-telegram" style="font-size: 2rem"></i>
+            </a>
+        </div>
+    </footer>
+
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @section Scripts {
+    <script name="Script" async scr="site.js"></script>
+    }
+</body>
+</html>
